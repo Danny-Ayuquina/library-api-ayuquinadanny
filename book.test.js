@@ -28,8 +28,8 @@ describe('Pruebas unitarias para book.js', () => {
         });
 
         test('código inválido: debe retornar false para formatos incorrectos', () => {
-            expect(isValidBookCode('cas101')).toBe(true); // minúsculas
-            expect(isValidBookCode('CASA101')).toBe(true); // demasiadas letras
+            expect(isValidBookCode('cas101')).toBe(false); // minúsculas
+            expect(isValidBookCode('CASA101')).toBe(false); // demasiadas letras
             expect(isValidBookCode('CA101')).toBe(false); // pocas letras
             expect(isValidBookCode('CAS1012')).toBe(false); // demasiados números
             expect(isValidBookCode('123CAS')).toBe(false); // formato al revés
